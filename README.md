@@ -1,127 +1,87 @@
-<div align="center">
+# Mohamed ElAmine Haj Mohamed
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2B97C7&center=true&vCenter=true&random=false&width=520&height=60&lines=Hey%2C+I'm+Amine+%F0%9F%91%8B;AI+%26+Full-Stack+Engineer;Deep+Learning+%C2%B7+Computer+Vision;Building+intelligent+apps+that+ship." alt="Typing SVG" />
-</a>
+**AI & Full-Stack Engineer.** I don't just train models, I build products powered by them.
 
-<br/>
+I'm a final-year engineering student in Artificial Intelligence & Data Science at EPI, Tunisia, working on deep learning, computer vision and NLP, from the dataset to the deployed app.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=M-Amine-HM&color=2b97c7&style=flat-square)](https://github.com/M-Amine-HM)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamedaminehm-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/mohamedaminehm/)
-[![Email](https://img.shields.io/badge/Email-mohamedaminehm07@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohamedaminehm07@gmail.com)
+**I'm looking for an AI / ML internship in 2027.**
 
-</div>
+[Portfolio](https://aminehm-portfolio.vercel.app) · [3D portfolio](https://myportfolio-3d-eta.vercel.app) · [LinkedIn](https://linkedin.com/in/mohamedaminehm) · [Email](mailto:mohamedaminehm07@gmail.com)
 
----
-## 🧠 About Me
-I'm a **final-year Computer Science engineering student** specializing in **Artificial Intelligence & Data Science** at EPI – International Multidisciplinary School.
-I don't just train models — I build products powered by them.
-- 🤖 Focused on **Machine Learning**, **Deep Learning**, and **Computer Vision** — building intelligent web & mobile applications
-- ⚡ **Competitive Programming Enthusiast** — algorithmic thinking & problem solving
-- 💡 Technical Lead at **EPI Competitive Programming Club**
-- 🌍 Volunteer — **FIFA World Cup Qatar 2022**
-- 🎯 Actively seeking an **AI Internship 2026**
-- 📫 **mohamedaminehm07@gmail.com**
-- 🌐 **Portfolio:** [aminehm-portfolio.vercel.app](https://aminehm-portfolio.vercel.app/)
----  
-## 🤖 AI & Machine Learning
+<a href="https://myportfolio-3d-eta.vercel.app"><img src="assets/lab.jpg" alt="The AI Lab, my 3D portfolio: a hall with one interactive station per project" width="100%"></a>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MediaPipe-00A67E?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</p>
+*Walk through my projects in [the AI Lab](https://myportfolio-3d-eta.vercel.app), built with React Three Fiber.*
 
----
+## Featured projects
 
-## 🌐 Web & Mobile Development
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/M-Amine-HM/MedVisionAI"><img src="assets/medvisionai.jpg" alt="MedVisionAI" width="100%"></a>
+      <h3><a href="https://github.com/M-Amine-HM/MedVisionAI">MedVisionAI</a></h3>
+      <p>Classifies chest X-rays into four classes, shows where it looked with Grad-CAM, and drafts a sourced report.</p>
+      <p><b>98.78% test accuracy</b> with a ResNet-18 + Vision Transformer ensemble.</p>
+      <p><i>PyTorch, LangChain, FAISS, FastAPI, React</i></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/M-Amine-HM/Industrial-Predictive-Maintenance-project"><img src="assets/maintenance.jpg" alt="Industrial Predictive Maintenance" width="100%"></a>
+      <h3><a href="https://github.com/M-Amine-HM/Industrial-Predictive-Maintenance-project">Industrial Predictive Maintenance</a></h3>
+      <p>Predicts machine failures from sensor readings and explains each alarm with SHAP.</p>
+      <p><b>0 false alarms on 1,999 held-out machines</b>, with 86% of failures detected.</p>
+      <p><i>LightGBM, Optuna, MLflow, FastAPI, React, Docker</i></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/M-Amine-HM/banking_agent_project"><img src="assets/banking.jpg" alt="Banking Support Agent" width="100%"></a>
+      <h3><a href="https://github.com/M-Amine-HM/banking_agent_project">Banking Support Agent</a></h3>
+      <p>A LangGraph agent that answers from a FAQ and waits for human approval before any refund or card block.</p>
+      <p><b>0.926 accuracy on 77 intents</b>, against 0.825 for zero-shot Gemini.</p>
+      <p><i>DistilBERT, LangGraph, FAISS, FastAPI, TypeScript</i></p>
+    </td>
+    <td valign="top">
+      <a href="https://football-analysis-sigma.vercel.app"><img src="assets/football.jpg" alt="Football Video Analytics" width="100%"></a>
+      <h3><a href="https://football-analysis-sigma.vercel.app">Football Video Analytics</a></h3>
+      <p>Tracks players and the ball in broadcast footage and projects them onto a 2D tactical map.</p>
+      <p><b>Possession, pitch control, heatmaps</b>, distance and speed per player.</p>
+      <p><i>YOLO11, BoT-SORT, OpenCV, PyTorch</i></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://huggingface.co/spaces/AmineHM/tunisian-derja-sentiment-classifier"><img src="assets/sentiment.jpg" alt="Tunisian Dialect Sentiment Analysis" width="100%"></a>
+      <h3><a href="https://huggingface.co/spaces/AmineHM/tunisian-derja-sentiment-classifier">Tunisian Dialect Sentiment</a></h3>
+      <p>Reads the sentiment of Tunisian Derja comments, in Arabic script and Arabizi. Try it live on Hugging Face.</p>
+      <p><b>0.971 macro-F1</b> on Arabic-script comments.</p>
+      <p><i>MARBERT, XLM-RoBERTa, Transformers, Gradio</i></p>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/M-Amine-HM/musee-3d"><img src="assets/musee.jpg" alt="Musée du Futur 2046" width="100%"></a>
+      <h3><a href="https://github.com/M-Amine-HM/musee-3d">Musée du Futur 2046</a></h3>
+      <p>A walkable 3D museum with an AI guide, built by our team at Nuit de l'Info 2026. <a href="https://musee-3d.vercel.app">Visit it</a>.</p>
+      <p><b>27 inventions in 6 rooms</b>, with an accessible version without 3D.</p>
+      <p><i>Next.js, React Three Fiber, Node.js, Gemini</i></p>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
+Also worth a look: [AirDraw](https://github.com/M-Amine-HM/Air-Drawing), drawing in the air with a webcam, and a [blockchain grades app](https://github.com/M-Amine-HM/blockchain-project) written from scratch in Python.
 
----
+## What I work with
 
-## 🛠️ Tools & Platforms
+- **AI & data:** Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Hugging Face, LangChain
+- **Web & mobile:** FastAPI, React, Node.js, Flutter
+- **Data & tools:** PostgreSQL, MongoDB, Docker, Git, Linux
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-</p>
+## Certificates
 
----
+- **NVIDIA:** [Predictive Maintenance](https://learn.nvidia.com/certificates?id=cBQSGd_ARUe5R_4iFv7oog), [Fundamentals of Deep Learning](https://learn.nvidia.com/certificates?id=NFTfEmm4TNe2ThTs-BiGyw), [Anomaly Detection](https://learn.nvidia.com/certificates?id=LReRsvgITUmEFgrfA2tu4Q)
+- **DataCamp:** [AI Engineer for Data Scientists Associate](https://www.datacamp.com/certificate/AEDS0013742275300)
+- **AWS Academy:** [Cloud Foundations](https://www.credly.com/badges/9824b465-63b4-4d46-9556-766de7ceac2c)
+- **Cisco:** [CCNA 1](https://www.credly.com/badges/de291171-eb77-4468-82aa-2a5119c05d28), [CCNA 2](https://www.credly.com/badges/74ee2abe-5db5-49e4-a110-60a8753ab4f2)
 
-## 📊 GitHub Stats
+## Beyond code
 
-<!-- <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=M-Amine-HM&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="180"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=M-Amine-HM&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180"/>
-
-</div> -->
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=M-Amine-HM&theme=tokyonight&hide_border=true" height="180"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=M-Amine-HM&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-</div>
-
----
-
-## 📜 Certifications
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python%20Mastery-Code%20with%20Mosh-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CCNA%201%20%26%202-Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS%20Cloud%20Foundations-Amazon-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-</p>
-
----
-
-## 🌍 Languages
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Arabic-Native-2b97c7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/French-B2%20%7C%20TCF%20465-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/English-B2-darkgreen?style=for-the-badge"/>
-</p>
-
----
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&pause=1000&color=2B97C7&center=true&vCenter=true&width=520&lines=I+don't+just+train+models+%E2%80%94+I+build+products+powered+by+them." alt="quote"/>
-</div>
+- Technical Lead of the EPI Competitive Programming Club
+- Volunteer at the FIFA World Cup Qatar 2022
+- Arabic (native), English (C1), French (B2)
